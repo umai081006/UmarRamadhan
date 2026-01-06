@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* contoh tambahan custom */
+body {
+  font-family: 'Inter', sans-serif;
+}
